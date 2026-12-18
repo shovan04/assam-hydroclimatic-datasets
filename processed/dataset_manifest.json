@@ -1,0 +1,33 @@
+{
+  "project": "Assam cloudburst event detection",
+  "region": "Assam, India (all districts; bbox 88.0,23.5 - 97.0,28.5)",
+  "years": "2018-2025",
+  "hourly_period_each_year": "01 May - 31 Oct (IST)",
+  "districts": 35,
+  "hourly_rows": 1236480,
+  "district_day_rows_training": 51520,
+  "detected_event_rows": 338,
+  "cloudburst_days_100mmph": 0,
+  "thresholds_mm": {
+    "cloudburst_1h": 100.0,
+    "heavy_1h": 50.0,
+    "heavy_3h": 150.0,
+    "extreme_24h": 250.0,
+    "proxy_3h": 100.0,
+    "proxy_daily_150": 150.0,
+    "proxy_daily_200": 200.0,
+    "proxy_percentiles": {
+      "p99.5": 0.995,
+      "p99.9": 0.999
+    }
+  },
+  "important_caveat": "ERA5 (~25 km) never reaches 100 mm/h over Assam in 2018-2025, so label_cloudburst_100mmph has zero positives. Use the explicit proxy labels (p99.5 / p99.9 / 3h>=100 / daily>=150) for modelling, or add IMD/GPM station or radar data for the strict IMD definition.",
+  "sources": [
+    "Open-Meteo Historical Weather API (ERA5) - hourly + daily rainfall",
+    "NASA POWER daily precipitation (independent cross-check, raw/)",
+    "CivicDataLab IDS-DRR-Assam / IDEA-FRM - boundary, FRIMS events",
+    "GSI field-validated landslide inventory (via SIH NER repo)",
+    "NASA Global Landslide Catalog + NASA EONET"
+  ],
+  "license_note": "IMD/CivicDataLab data: cite sources. IMD gridded data may not be redistributed raw. ERA5/POWER/EONET are open."
+}

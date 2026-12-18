@@ -1,0 +1,64 @@
+NOTICE — THIRD-PARTY DATA SOURCES AND ATTRIBUTIONS
+==================================================
+
+This repository contains data obtained from public APIs and public GitHub
+repositories. The compilation is licensed under CC BY-NC 4.0 (see LICENSE),
+but the underlying sources retain their own terms. Please cite all of them.
+
+1. OPEN-METEO HISTORICAL WEATHER API (ERA5 reanalysis)
+   URL   : https://open-meteo.com/en/docs/historical-weather-api
+   Used  : Hourly and daily precipitation for 35 Assam district centroids,
+           2018-2025 (stored in raw/rainfall/ and derived CSVs).
+   Credit: Open-Meteo.com; ECMWF ERA5 reanalysis via the Copernicus Climate
+           Change Service (C3S). ERA5 data is generally available under
+           CC BY 4.0; Open-Meteo's API has its own non-commercial terms.
+           https://creativecommons.org/licenses/by/4.0/
+
+2. NASA POWER ( Prediction Of Worldwide Energy Resources )
+   URL   : https://power.larc.nasa.gov/data-access-viewer/
+   Used  : Independent daily precipitation cross-check per district.
+   Credit: NASA POWER project (MERRA-2 based). NASA-produced data is generally
+           public domain; attribution is requested.
+
+3. NASA EONET (Earth Observatory Natural Event Tracker)
+   URL   : https://eonet.gsfc.nasa.gov/api/v3/events
+   Used  : Flood and landslide event records within the Assam bounding box.
+   Credit: NASA EONET / NASA Earth Observatory.
+
+4. NASA GLOBAL LANDSLIDE CATALOG (GLC)
+   URL   : https://gpm.nasa.gov/landslides/catalog.html
+   Used  : Historical landslide points, filtered to Assam.
+   Credit: NASA Global Landslide Catalog.
+
+5. GEOLOGICAL SURVEY OF INDIA (GSI) LANDSLIDE INVENTORY
+   URL   : https://www.gsi.gov.in/
+   Used  : Field-validated landslide inventory points, filtered to Assam.
+           Obtained via the repository in item 6 below.
+   Credit: Geological Survey of India, Ministry of Mines, Government of India.
+           Please attribute GSI and check their terms before republishing.
+
+6. CIVICDATALAB — IDS-DRR-ASSAM-RISK-MODEL (formerly IDEA-FRM)
+   URL   : https://github.com/CivicDataLab/IDS-DRR-Assam-Risk-Model
+           https://github.com/CivicDataLab/IDEA-FRM
+   Used  : Assam district boundary GeoJSON, FRIMS embankment-breach and
+           landslide daily reports (2022), landslide/breach tables.
+   Credit: CivicDataLab. IDEA-FRM states CC BY 4.0 for its content; the
+           IDS-DRR repository states GNU AGPL-3.0 for its code. This project
+           redistributes only derived data tables and credits CivicDataLab.
+           https://creativecommons.org/licenses/by/4.0/
+
+7. SIH NER LANDSLIDE EARLY WARNING REPOSITORY (data host for GSI/GLC CSVs)
+   URL   : https://github.com/codeishitech/AI-Based-Landslide-Susceptibility-Risk-Monitoring-System-for-Northeast-India
+   Used  : Cleaned GSI and GLC CSV extracts used as the download source.
+   Credit: Repository authors; original inventories credited in items 4 and 5.
+
+NOT INCLUDED
+------------
+  * India Meteorological Department (IMD) 0.25-degree gridded rainfall is NOT
+    redistributed here. It is (c) IMD Pune and subject to IMD data-supply terms.
+    Download it yourself from https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html
+  * ASDMA daily flood-report PDFs are NOT redistributed here.
+  * CHIRPS and GPM IMERG are NOT included.
+
+If you believe any attribution is incomplete, please open an issue so it can
+be corrected.

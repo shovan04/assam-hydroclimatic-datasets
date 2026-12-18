@@ -1,0 +1,83 @@
+event_id,source,state,district,slide_name,latitude,longitude,event_date_raw
+NASA_GLC_7,NASA_GLC,Assam,,Lumding-Badarpur section in North Cachar Hills district,25.5215,93.1645,2009-08-20
+NASA_GLC_10,NASA_GLC,Assam,,National Highway 53 at Nungba in Tamenglong district of Manipur,24.75,93.4333,2007-10-21
+NASA_GLC_15,NASA_GLC,Assam,,The Imphal-Jiribam Section Of Nh-37 In Tamenglong District,24.7625,93.4341,2013-08-17
+NASA_GLC_17,NASA_GLC,Assam,,"Paglanala village, Dholai Block, near Dwarbandh locality of the district, Cachar district (could only find district) 45 km from Silchar, Assam",25.1553,93.028,2010-04-01
+NASA_GLC_19,NASA_GLC,Assam,,"between Harangajao and Mailongdisa, Assa,",25.1175,92.8573,2012-06-03
+NASA_GLC_23,NASA_GLC,Assam,,"Tamenglong, Manipur",24.9829,93.5063,2013-09-01
+NASA_GLC_24,NASA_GLC,Assam,,"Portions of NH 39, Connectin Manipur with Assam via Nagaland",25.5125,93.3613,2011-06-29
+NASA_GLC_26,NASA_GLC,Assam,,"Tamei, Tamenglong district on Imphal-Tamenglong (IT) road",24.9925,93.5,2009-08-20
+NASA_GLC_30,NASA_GLC,Assam,,"Lakhimpur district, Bihpuria, Assam",27.2298,94.0989,2008-06-15
+NASA_GLC_34,NASA_GLC,Assam,,"Maighuli, Guwahati, Meghalaya",26.1548,91.7351,2011-09-23
+NASA_GLC_39,NASA_GLC,Assam,,"road between Haflong and Lanka, Assam",25.5242,92.9914,2010-10-09
+NASA_GLC_56,NASA_GLC,Assam,,"NH-53 at Nungba police station, Kambirong(?), Manipur",24.7505,93.4221,2010-08-27
+NASA_GLC_59,NASA_GLC,Assam,,"Lalunggaon, Guwahati,  Assam",26.149,91.7351,2012-06-20
+NASA_GLC_60,NASA_GLC,Assam,,"Kaiphundai(?)-Tousem(in Assam) road, Tamenglong district, Manipur",25.0672,93.4093,2011-05-22
+NASA_GLC_63,NASA_GLC,Assam,,"Guwahati, Assam",26.1475,91.7356,2012-06-02
+NASA_GLC_68,NASA_GLC,Assam,,"Bilaipur, Hailakandi district, Assam, India",24.5202,92.7239,2016-05-18
+NASA_GLC_70,NASA_GLC,Assam,,Noonmati,26.1985,91.7998,2014-09-22
+NASA_GLC_73,NASA_GLC,Assam,,"Longlem, Nagaland",26.8727,94.9275,2013-08-16
+NASA_GLC_79,NASA_GLC,Assam,,"Sonachirra, Karimganj district, Assam, India",24.4638,92.4943,2016-05-18
+NASA_GLC_85,NASA_GLC,Assam,,"Satgarakul Village, Karimganj, Assam State",24.8669,92.3576,2014-05-09
+NASA_GLC_90,NASA_GLC,Assam,,Dakhingaon,26.1314,91.7548,2014-09-22
+NASA_GLC_92,NASA_GLC,Assam,,North Lakhimpur,27.2333,94.1167,2008-10-29
+NASA_GLC_96,NASA_GLC,Assam,,Kamakhya Temple,26.1666,91.7042,2015-09-23
+NASA_GLC_100,NASA_GLC,Assam,,Lakhipur,24.7979,92.9974,2015-07-22
+NASA_GLC_101,NASA_GLC,Assam,,Garchuk,26.1044,91.7082,2014-09-22
+NASA_GLC_118,NASA_GLC,Assam,,Narakasur,26.1407,91.7645,2014-06-26
+NASA_GLC_119,NASA_GLC,Assam,,NH 37 at Awang Khul,24.808,93.117,2011-09-06
+NASA_GLC_123,NASA_GLC,Assam,,"Kamrup district, Assam, India",25.9611,91.3681,2016-07-07
+NASA_GLC_125,NASA_GLC,Assam,,"Raj Bhavan Guwahati, Assam",26.1978,91.7665,2010-04-20
+NASA_GLC_132,NASA_GLC,Assam,,"Dispur : According to report, a huge hillock slipped into the house after heavy rain where Dinesh Bodo along with his wife and daughter lived in. Thi*",26.1062,91.8717,2015-07-25
+NASA_GLC_135,NASA_GLC,Assam,,"Nursery, North Guwahati, Guwahati, Assam,",26.1662,91.7138,2013-05-11
+NASA_GLC_138,NASA_GLC,Assam,,Batahghuli,26.1324,91.8342,2014-09-22
+NASA_GLC_146,NASA_GLC,Assam,,Dhirenpara,26.1295,91.7056,2014-09-22
+NASA_GLC_151,NASA_GLC,Assam,,"Noonmati Nijarapar area of the city, Guwahati, Assam, India",26.1963,91.8074,2016-07-14
+NASA_GLC_154,NASA_GLC,Assam,,VIP Road,26.159,91.8178,2014-09-22
+NASA_GLC_155,NASA_GLC,Assam,,"Kamrup, and Sonitpur, Assam",26.3333,91.25,2008-10-29
+NASA_GLC_159,NASA_GLC,Assam,,between Mahur and Phaiding railway stations on Barail hills (Mahur and Barail hills located),25.1718,93.123,2009-08-27
+NASA_GLC_163,NASA_GLC,Assam,,Maligaon,26.1868,91.6739,2015-09-01
+NASA_GLC_165,NASA_GLC,Assam,,NH 37,26.5836,93.0038,2011-07-24
+NASA_GLC_174,NASA_GLC,Assam,,"Kimin-Ziro road in Papum Pare district, road between Doimukh and Sagalee, Doimukh-Hoj road; Arunachal Pradesh",27.163,94.0,2008-08-14
+NASA_GLC_175,NASA_GLC,Assam,,"Bhangagarh, Assam",26.1619,91.7697,2014-06-27
+NASA_GLC_177,NASA_GLC,Assam,,"NH44, Malidhor area,  Baleswar",25.0951,92.3567,2012-06-13
+NASA_GLC_179,NASA_GLC,Assam,,Hatsingimari,25.7238,89.9032,2014-09-23
+NASA_GLC_180,NASA_GLC,Assam,,"A Cachar District village, near village of Srinager, Assam",24.9849,92.8411,2008-05-20
+NASA_GLC_191,NASA_GLC,Assam,,"road between Halfong and Redzol(?) or Silchar, Assam",25.0477,92.801,2010-07-25
+NASA_GLC_194,NASA_GLC,Assam,,Bamunimaidam,26.1844,91.7896,2014-06-26
+NASA_GLC_202,NASA_GLC,Assam,,Amingaon,26.49349035,91.72137514,2015-09-01
+NASA_GLC_210,NASA_GLC,Assam,,"Piyali Phukan Nagar, Guwahati, India",26.1961,91.7825,2016-06-22
+NASA_GLC_218,NASA_GLC,Assam,,"Bilaipur, Hailakandi district, Assam, India",24.5204,92.7264,2016-05-18
+NASA_GLC_221,NASA_GLC,Assam,,"Sarania Hills, North Guwahati, Guwahati, Assam,",26.1771,91.7599,2013-05-11
+NASA_GLC_223,NASA_GLC,Assam,,"Chumukedima, Dimapur",25.7713,93.8067,2011-08-13
+NASA_GLC_231,NASA_GLC,Assam,,"Highway 53 at Tupul, Tamenglong district",24.9786,93.5027,2010-07-29
+NASA_GLC_232,NASA_GLC,Assam,,Shillong Road at Kuliang in the Jaintia Hills,25.2946,92.8339,2007-08-26
+NASA_GLC_233,NASA_GLC,Assam,,Lalunggaon near Gorchuk area,26.1226,91.7162,2012-06-22
+NASA_GLC_235,NASA_GLC,Assam,,Rongpur village under Bhairabhnagar panchayat in Karimganj district,24.6005,92.3814,2010-06-03
+NASA_GLC_242,NASA_GLC,Assam,,"Pub Sarania hill, South Sarania, Guwahati, Assam, India",26.1768,91.7702,2016-07-14
+NASA_GLC_249,NASA_GLC,Assam,,"Boragaon, North Guwahati, Guwahati, Assam,",26.1016,91.6906,2013-05-11
+NASA_GLC_251,NASA_GLC,Assam,,"Kharghuli, Guwahati, Assam",26.1965,91.763,2010-04-20
+NASA_GLC_252,NASA_GLC,Assam,,Natonal Highway in Jorabat area,26.1028,91.8806,2015-08-22
+NASA_GLC_262,NASA_GLC,Assam,,Ratacherra,25.0318,92.4584,2015-03-19
+NASA_GLC_265,NASA_GLC,Assam,,"Sonaighuli area near Kahilipara, Guwahati City, Assam",26.1049,91.7369,2012-06-25
+NASA_GLC_268,NASA_GLC,Assam,,"Batahguli, Guwahati, Assam",26.1309,91.8383,2013-10-06
+NASA_GLC_273,NASA_GLC,Assam,,"Silchar-Haflong rd., at Reko(Rekha )(?), near Harangajao, Barail Hills, Assam",25.0888,92.8551,2011-05-24
+NASA_GLC_278,NASA_GLC,Assam,,Kangtsung Village,26.7103,94.693,2013-08-11
+NASA_GLC_280,NASA_GLC,Assam,,"Nungba, Tamenglong, Manipur",24.7679,93.4108,2010-10-08
+NASA_GLC_289,NASA_GLC,Assam,,"rails between Jatinga and Longrangjao(?), Assam",25.0633,92.8025,2010-06-16
+NASA_GLC_303,NASA_GLC,Assam,,"Kharghuli Hills, Assam",26.1964,91.7652,2014-06-28
+NASA_GLC_306,NASA_GLC,Assam,,Guwahati,26.1833,91.8,2007-09-13
+NASA_GLC_314,NASA_GLC,Assam,,"between Haflong and  Bagetar, Assam",25.1775,93.0123,2012-06-03
+NASA_GLC_315,NASA_GLC,Assam,,"between Maibang and Daotohaja, Assam",25.3056,93.1265,2012-06-03
+NASA_GLC_319,NASA_GLC,Assam,,"Khongsang, Tamenglong, Manipur,",24.9926,93.4946,2013-05-12
+NASA_GLC_322,NASA_GLC,Assam,,"Nilachal Hill, Guwahati, Assam",26.1665,91.7049,2013-10-06
+NASA_GLC_325,NASA_GLC,Assam,,"Haflong, Assam",25.1796,93.0083,2010-10-09
+NASA_GLC_331,NASA_GLC,Assam,,"rails between Mahur and Wadringdisa(?), Assam",25.2269,93.1658,2010-06-15
+NASA_GLC_334,NASA_GLC,Assam,,Kailashpur hill,26.1468,91.6469,2015-02-14
+NASA_GLC_336,NASA_GLC,Assam,,"Hailākāndi : Two labourers died while another was injured in a landslide in Assam's Hailakandi district, the police said today.",24.6108,92.562,2015-02-19
+NASA_GLC_340,NASA_GLC,Assam,,"Ramchandi , Hailakandi District, Assam, India",24.5308,92.5121,2016-05-18
+NASA_GLC_345,NASA_GLC,Assam,,"Noonmati, Guwahati, Assam, India",26.1966,91.802,2016-07-20
+NASA_GLC_346,NASA_GLC,Assam,,"between Mahur and Maigrandisa(?) or Lumding, Assam",25.4749,93.1477,2010-10-09
+NASA_GLC_347,NASA_GLC,Assam,,Lalmati,26.1097,91.7747,2014-09-22
+NASA_GLC_349,NASA_GLC,Assam,,Pamohi,26.1001,91.6849,2014-09-22
+NASA_GLC_351,NASA_GLC,Assam,,Guwahati,26.1699,91.7986,2007-07-19

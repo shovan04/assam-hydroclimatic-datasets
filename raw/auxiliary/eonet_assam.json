@@ -1,0 +1,143 @@
+{
+	"title": "EONET Events",
+	"description": "Natural events from EONET.",
+	"link": "https://eonet.gsfc.nasa.gov/api/v3/events",
+	"events": [
+		{
+			"id": "EONET_15766",
+			"title": "Flood in Bhutan 1103538",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_15766",
+			"closed": "2025-10-05T00:00:00Z",
+				"categories": [
+					{
+					"id": "floods",
+					"title": "Floods"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "GDACS",
+					"url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1103538"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": null,
+					"magnitudeUnit": null,
+					"date": "2025-10-03T20:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 89.2357556, 27.3596658 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_15532",
+			"title": "Flood in Bangladesh 1103509",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_15532",
+			"closed": "2025-09-19T00:00:00Z",
+				"categories": [
+					{
+					"id": "floods",
+					"title": "Floods"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "GDACS",
+					"url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1103509"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": null,
+					"magnitudeUnit": null,
+					"date": "2025-09-17T20:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 90.0978252395603, 25.093484749999998 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_14236",
+			"title": "Flood in India 1103374",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_14236",
+			"closed": "2025-07-06T00:00:00Z",
+				"categories": [
+					{
+					"id": "floods",
+					"title": "Floods"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "GDACS",
+					"url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1103374"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": null,
+					"magnitudeUnit": null,
+					"date": "2025-07-04T20:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 93.721703, 25.911744 ]
+							}
+
+						
+			]
+		},
+
+			{
+			"id": "EONET_13377",
+			"title": "Flood in India 1103235",
+            "description": null,
+			"link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_13377",
+			"closed": "2025-04-26T00:00:00Z",
+				"categories": [
+					{
+					"id": "floods",
+					"title": "Floods"
+				}
+
+	    				],
+    			"sources": [
+					{
+					"id": "GDACS",
+					"url": "https://www.gdacs.org/report.aspx?eventtype=FL&eventid=1103235"
+				}
+
+						
+			],
+					"geometry": [
+					{
+							"magnitudeValue": null,
+					"magnitudeUnit": null,
+					"date": "2025-04-23T20:00:00Z",
+					"type": "Point", 
+							"coordinates": [ 88.5211163430433, 27.8121896 ]
+							}
+
+						
+			]
+		}
+
+		]
+}

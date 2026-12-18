@@ -1,0 +1,59 @@
+ASSAM CLOUDBRUST EVENT DATASETS — LICENSE
+==========================================
+
+Copyright (c) 2026 Shovan. All rights reserved in the compilation,
+documentation and original scripts created for this repository.
+
+This repository — including the compiled/derived datasets in `processed/`,
+the raw API responses in `raw/`, the automation scripts in `scripts/`, and the
+documentation — is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+Full legal text : LICENSE-CC-BY-NC-4.0.txt
+Human summary  : https://creativecommons.org/licenses/by-nc/4.0/
+
+YOU MAY
+-------
+  * Use this repository and its data for a final-year project, coursework,
+    academic research, teaching, and machine-learning model training.
+  * Copy, modify, remix, and redistribute the material, including publishing
+    trained models and research results derived from it, provided you give
+    appropriate credit and indicate any changes.
+  * Use it internally within a university or research institution.
+
+YOU MAY NOT
+-----------
+  * Sell, rent, lease, sublicense, or commercially distribute this repository
+    or any of its datasets.
+  * Include the data in a paid product, paid API, paid course, or any other
+    commercial offering without prior written permission from the author.
+  * Remove the attribution notices in this file, NOTICE, or README.md.
+
+REQUIREMENTS
+------------
+  * Attribution: credit this repository and the original data sources listed
+    in NOTICE and in README.md ("Data sources & provenance").
+  * If you modify or build upon the data, state that you did so.
+  * No extra legal terms or technological restrictions may be imposed on the
+    licensed material.
+
+NO WARRANTY
+-----------
+  The material is provided "as is", without warranty of any kind, express or
+  implied. The author is not liable for any claim or damages arising from its
+  use. The data is a research artifact, not an official warning system.
+
+IMPORTANT — THIRD-PARTY DATA
+----------------------------
+  This license covers the compilation, arrangement, derived tables and original
+  code authored here. It does NOT relicense third-party source data. Each
+  upstream source keeps its own license and terms (see NOTICE and README.md).
+  Nothing here overrides those upstream terms. If an upstream license conflicts
+  with CC BY-NC 4.0, the upstream terms govern that source data.
+
+  In particular: ERA5 via Open-Meteo, NASA POWER, NASA EONET, NASA GLC, the
+  Geological Survey of India inventory, and CivicDataLab IDS-DRR/IDEA-FRM data
+  must be attributed as described in NOTICE. IMD gridded rainfall is NOT
+  included in this repository and may not be redistributed under this license.
+
+Contact for permission requests: open an issue on this repository.
