@@ -1,0 +1,55 @@
+{
+  "dataset": "Assam atmospheric data 2026, 3-hourly",
+  "region": "Assam, India - 35 districts (same centroids as the cloudburst dataset)",
+  "coverage": {
+    "from": "2026-01-01",
+    "to": "2026-12-19"
+  },
+  "interval_hours": 3,
+  "slots_per_day": 8,
+  "slot_start_hours_ist": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21
+  ],
+  "variables": {
+    "pressure_hpa": {
+      "api_variable": "pressure_msl",
+      "unit": "hPa"
+    },
+    "temperature_c": {
+      "api_variable": "temperature_2m",
+      "unit": "degC"
+    },
+    "wind_speed_kmh": {
+      "api_variable": "wind_speed_10m",
+      "unit": "km/h"
+    },
+    "relative_humidity_pct": {
+      "api_variable": "relative_humidity_2m",
+      "unit": "%"
+    },
+    "dew_point_c": {
+      "api_variable": "dew_point_2m",
+      "unit": "degC"
+    },
+    "precipitation_3h_mm": {
+      "api_variable": "precipitation",
+      "unit": "mm per 3 hours"
+    }
+  },
+  "rows_3hourly": 98840,
+  "rows_daily_wide": 12355,
+  "aggregation": {
+    "precipitation": "sum of 3 hourly values in the window (mm/3h)",
+    "other_variables": "instantaneous value at window start (00,03,...,21 IST)"
+  },
+  "source": "Open-Meteo Historical Weather API (ERA5), https://archive-api.open-meteo.com/v1/archive",
+  "caveat": "2026 ERA5 archive data may be provisional and the year is incomplete; final values can be revised by the provider.",
+  "license": "CC BY-NC 4.0 (see ../../LICENSE); upstream ERA5/Open-Meteo terms apply to the source data (see ../../NOTICE)."
+}

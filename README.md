@@ -13,6 +13,14 @@ Everything is scoped to Assam (all districts, bbox `88.0,23.5 – 97.0,28.5`) an
 > ≥50 mm/h and ≥250 mm/day. Use a proxy label for modelling and state clearly
 > that it is a *cloudburst-like extreme*, not the strict IMD definition.
 
+## Additional dataset
+
+[`atmospheric_2026/`](atmospheric_2026/README.md) contains a second dataset for
+the same 35 Assam districts: pressure, temperature, wind speed, humidity, dew
+point and precipitation at **3-hour intervals (8 slots/day)** throughout 2026.
+It is fetched from the Open-Meteo API by its own scripts and can be joined to
+the cloudburst table on `district` + `date`.
+
 ## Quick start
 
 ```bash
@@ -30,7 +38,6 @@ The pipeline resumes: already-downloaded years are skipped unless `--force`.
 ASSAM_CLOUDBRUST_EVENT_DATASETS/
 ├── README.md
 ├── LICENSE                 # CC BY-NC 4.0 (educational / research use, no selling)
-├── LICENSE-CC-BY-NC-4.0.txt # full official legal text
 ├── NOTICE                  # upstream data credits and their licenses
 ├── .gitignore
 ├── scripts/
@@ -125,7 +132,7 @@ Two things to know about the rainfall source:
 This repository (compiled datasets, derived CSVs, automation scripts and docs)
 is licensed under **CC BY-NC 4.0** — Attribution-NonCommercial 4.0 International.
 
-- **File:** `LICENSE` (summary + terms), `LICENSE-CC-BY-NC-4.0.txt` (official full text)
+- **File:** `LICENSE` (summary + terms); official full text at https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt
 - **Allowed:** final-year projects, coursework, academic research, teaching and
   **machine-learning model training**; copying, modifying and redistributing with
   credit; publishing trained models and research results derived from the data.
